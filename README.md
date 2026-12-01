@@ -6,7 +6,9 @@ It uses some predefined sections from **Material Kit 3** template for Bootstrap5
 
 
 ## Preview
-![Zero-Dawn v2.0](./images/zero-dawn-v2.png)
+![v2.the-whiz.dev preview](docs/preview.webp)
+
+**Live site:** [v2.the-whiz.dev](https://v2.the-whiz.dev)
 
 
 ## How to Use
